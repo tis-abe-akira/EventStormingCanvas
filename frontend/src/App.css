@@ -1,0 +1,17 @@
+/* src/App.css */
+#root {
+  max-width: none; /* 最大幅を無効に */
+  margin: 0; /* マージンをリセット */
+  padding: 0; /* パディングをリセット */
+  text-align: center; /* タイトルを中央寄せ */
+}
+
+.App {
+  /* ここにAppコンポーネント全体のスタイル */
+  display: flex; /* 子要素をFlexboxで配置 */
+  flex-direction: column; /* 縦方向に並べる */
+  height: 100vh; /* ビューポートの高さいっぱいに */
+  overflow: hidden; /* 溢れたコンテンツを非表示 (キャンバスは内部でスクロール) */
+}
+
+/* Viteのロゴなどのスタイルは削除またはコメントアウト */

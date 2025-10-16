@@ -1,0 +1,31 @@
+/* リサイズハンドルのスタイル */
+.react-resizable {
+  position: relative;
+}
+
+.react-resizable-handle {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  bottom: 0;
+  right: 0;
+  background-color: transparent;
+  cursor: se-resize;
+  z-index: 10;
+}
+
+/* ReactFlowのドラッグ機能から除外するためのクラス */
+.react-resizable-handle.nodrag {
+  pointer-events: auto !important;
+}
+
+/* リサイズハンドルのホバー時のスタイル */
+.react-resizable-handle:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 0 0 5px 0;
+}
+
+/* リサイズハンドルのアクティブ時のスタイル */
+.react-resizable-handle:active {
+  background-color: rgba(255, 255, 255, 0.5);
+}
