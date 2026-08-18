@@ -372,7 +372,7 @@ async def generate_nodes_ai(body: GenerateNodesRequest):
     try:
         # AIからのレスポンス (EventStormingCanvas オブジェクト)
         ai_response_object = chain.invoke({"user_input": user_prompt})
-        
+
         # EventStormingCanvas オブジェクトを辞書に変換してそのまま返す
         return JSONResponse(content=ai_response_object.model_dump())
     except Exception as e:

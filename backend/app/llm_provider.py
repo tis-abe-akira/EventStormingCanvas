@@ -54,9 +54,13 @@ class LLMProvider:
                 
             self.logger.info(f"Bedrock使用: {model_id} (リージョン: {aws_region})")
             
+            # Converse APIを使用する（legacy Invoke APIのwith_structured_outputは
+            # "claude-3"を含むモデルIDのみをサポートするハードコード判定があり、
+            # Claude Sonnet 4系などの新しいモデルでValueErrorになるため）
             return ChatBedrock(
                 model_id=model_id,
                 region_name=aws_region,
+                beta_use_converse_api=True,
                 model_kwargs={
                     "temperature": temperature,
                     "max_tokens": 4000
